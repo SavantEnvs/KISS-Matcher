@@ -1,0 +1,9 @@
+project: savantenvs/KISS-Matcher
+target: fuzz_prune_and_solve
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_prune_and_solve/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_prune_and_solve
+    libfuzzer: true
+    timeout: 10
